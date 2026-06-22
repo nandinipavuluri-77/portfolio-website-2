@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Portfolio</title>
+
+    <meta name="description" content="Professional Portfolio Website">
+    <meta name="keywords" content="Portfolio, Web Developer, Student">
+    <meta name="author" content="Your Name">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Main Navigation">
+            <h1>Portfolio</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle">
+                Dark Mode
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome</h2>
+            <p>Information Technology Student</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Your introduction here.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <article>
+                <h3>Frontend</h3>
+                <p>HTML CSS JavaScript</p>
+            </article>
+
+            <article>
+                <h3>Programming</h3>
+                <p>Python Java</p>
+            </article>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Portfolio Website</h3>
+                <p>Description</p>
+            </article>
+
+            <article>
+                <h3>Task Manager</h3>
+                <p>Description</p>
+            </article>
+
+            <article>
+                <h3>Weather App</h3>
+                <p>Description</p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <form>
+
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    required
+                >
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    rows="5"
+                    required>
+                </textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
